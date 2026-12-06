@@ -19,6 +19,12 @@ HeartTrack++ records a Bluetooth heart-rate chest strap, such as a Polar H10 or 
     </video>
     <figcaption>ECG: the live sweep, and the average beat with PR, QRS, QT, and QTc.</figcaption>
   </figure>
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/breathing.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="The Breathing card: breathing rate from chest motion and from the heartbeat settle from rhythm unclear to clear and agree, over a live chest-motion wave.">
+      Breathing rate from chest motion and from the heartbeat.
+    </video>
+    <figcaption>Breathing: from chest motion and from the heartbeat, and whether they agree.</figcaption>
+  </figure>
 </div>
 
 - [Support](support)
