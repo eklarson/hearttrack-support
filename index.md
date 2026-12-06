@@ -25,6 +25,12 @@ HeartTrack++ records a Bluetooth heart-rate chest strap, such as a Polar H10 or 
     </video>
     <figcaption>Breathing: from chest motion and from the heartbeat, and whether they agree.</figcaption>
   </figure>
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/hrv.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="The heart rate variability card: RMSSD, SDNN, the time-domain table, and the R-R histogram, then the live Poincaré plot with its SD1 and SD2 ellipse.">
+      Heart rate variability and the live Poincaré plot.
+    </video>
+    <figcaption>HRV: RMSSD, SDNN, and the live Poincaré plot, every beat.</figcaption>
+  </figure>
 </div>
 
 - [Support](support)
