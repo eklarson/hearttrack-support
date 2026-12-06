@@ -5,6 +5,8 @@ permalink: /support
 
 # HeartTrack++ Support
 
+To see what the app does, watch the [Features](features) page.
+
 ## Getting help
 
 Found a bug or have a question? Email [eklarson@mail.grokbot.com](mailto:eklarson@mail.grokbot.com) and describe what happened, which strap you use, your iPhone and iOS version, and the steps that led to it. A log helps: in HeartTrack++, open Logs, tap the log's menu, and choose Share compressed (.gz). Logs hold your heart data, so only send one if you're comfortable doing so.
