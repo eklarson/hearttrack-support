@@ -33,3 +33,7 @@ Open Logs, tap a log's menu, and choose Share for AI. It makes one small text fi
 
 **Does HeartTrack send my data anywhere?**
 No. Everything stays on your devices unless you share a file yourself. See the [Privacy Policy](privacy).
+
+---
+
+© 2026 Erik Larson. All rights reserved.

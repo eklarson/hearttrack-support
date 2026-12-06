@@ -48,3 +48,7 @@ If this policy changes, the update will be posted on this page with a new effect
 ## Contact
 
 Questions about this policy? Email [eklarson@mail.grokbot.com](mailto:eklarson@mail.grokbot.com) or visit the [support page](support).
+
+---
+
+© 2026 Erik Larson. All rights reserved.

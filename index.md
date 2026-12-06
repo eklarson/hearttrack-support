@@ -8,3 +8,7 @@ HeartTrack records a Bluetooth heart-rate chest strap, such as a Polar H10 or My
 
 - [Support](support)
 - [Privacy Policy](privacy)
+
+---
+
+© 2026 Erik Larson. All rights reserved.
