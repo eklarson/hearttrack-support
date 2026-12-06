@@ -33,7 +33,28 @@ RMSSD, SDNN, and the full time-domain table over 1, 2, or 5 minutes or the whole
 
 ## Logging and Apple Health
 
+<video src="assets/logs.mp4" autoplay muted loop playsinline width="280" style="border-radius: 24px;" aria-label="The Logs page, then a log's details and its menu: Share Log, Save to Apple Health, Session statistics, Review recorded session, and Share for AI."></video>
+
 Start logging at any time, keeping what the strap has already sent. Logs record every packet, beat, and ECG frame, and keep going overnight with the screen off. Save heart rate, HRV, breathing rate, and beat-to-beat times to Apple Health. Review a session afterwards, or use Share for AI to hand one summary file to the AI assistant of your choice.
+
+## Session review
+
+Open any log, even the one still recording, and drag the time slider through it. Every card follows: heart rate and RMSSD, breathing from both sources, the ECG strip and the average beat at that moment, HRV over the window you choose, and the Poincaré plot, on axes that can stay fixed for the whole session so the cloud's changes are easy to see.
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/review.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="Session statistics: dragging the time slider moves the selected moment on the heart rate and RMSSD chart, and the breathing rates and wave follow."></video>
+    <figcaption>Heart rate, RMSSD, and breathing at any moment.</figcaption>
+  </figure>
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/review-ecg.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="Session statistics: the ECG strip and the average beat with PR, QRS, QT, and QTc change as the time slider moves."></video>
+    <figcaption>The ECG and average beat at any moment.</figcaption>
+  </figure>
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/poincare.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="Session statistics: the Poincaré plot on fixed axes changes as the time slider moves through the session."></video>
+    <figcaption>The Poincaré plot through the session, on fixed axes.</figcaption>
+  </figure>
+</div>
 
 ## Apple Watch and Apple TV
 
