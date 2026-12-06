@@ -6,9 +6,20 @@ title: HeartTrack++
 
 HeartTrack++ records a Bluetooth heart-rate chest strap, such as a Polar H10 or Myzone, on your iPhone: heart rate, beat-to-beat intervals, heart rate variability, breathing rate, and, with a Polar H10, a single-lead ECG and chest motion. It can save to Apple Health, record runs on Apple Watch, and show the live view on an Apple TV.
 
-<video src="assets/connect.mp4" autoplay muted loop playsinline width="300" style="border-radius: 24px;" aria-label="HeartTrack++ opening: the title gains a plus as the strap connects and another when the heart rate goes live, then the ECG starts.">
-  HeartTrack++ connecting to a Polar H10 and showing the live ECG.
-</video>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/connect.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="HeartTrack++ opening: the title gains a plus as the strap connects and another when the heart rate goes live, then the ECG starts.">
+      HeartTrack++ connecting to a Polar H10 and showing the live ECG.
+    </video>
+    <figcaption>Connecting: the title earns its plusses as the strap comes live.</figcaption>
+  </figure>
+  <figure style="margin: 0; width: 230px;">
+    <video src="assets/ecg.mp4" autoplay muted loop playsinline width="230" style="border-radius: 24px;" aria-label="The live ECG sweep from a Polar H10, then the average beat with its P, QRS, and T marks and PR, QRS, QT, and QTc.">
+      The live ECG and the average beat.
+    </video>
+    <figcaption>ECG: the live sweep, and the average beat with PR, QRS, QT, and QTc.</figcaption>
+  </figure>
+</div>
 
 - [Support](support)
 - [Privacy Policy](privacy)
