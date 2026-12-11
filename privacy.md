@@ -5,7 +5,7 @@ permalink: /privacy
 
 # HeartTrack++ Privacy Policy
 
-*Effective December 5, 2026*
+*Effective December 10, 2026*
 
 HeartTrack++ is built to keep your heart data on your own devices. This policy explains what the app accesses and what it does with it. It covers the iPhone app and its Apple Watch and Apple TV companions.
 
@@ -17,7 +17,7 @@ Nothing. HeartTrack++ has no accounts, servers, analytics, advertising, or track
 
 **Your chest strap (Bluetooth).** With your permission, HeartTrack++ connects to your heart-rate strap and records what it sends: heart rate, the time between beats, sensor contact, and the strap's name, model, serial number, and battery level. With a Polar H10 it can also record a single-lead ECG and the strap's motion, which HeartTrack++ uses for breathing rate and sleep position. The only commands HeartTrack++ sends to a strap are the ones that start and stop those Polar H10 streams.
 
-**Apple Health.** If you turn on Save to Apple Health, HeartTrack++ writes heart rate, heart rate variability (SDNN), breathing rate, and heartbeat timing to Health. The iPhone app reads back only samples HeartTrack++ itself saved, to tell you whether a log is already in Health; it does not read your other health records. On Apple Watch, HeartTrack++ starts an outdoor run workout so recording continues with your wrist down, and saves that workout to Health; the workout reads the watch's own heart rate, energy, and distance while it runs. You can change Health access at any time in the Health app under Sharing > Apps.
+**Apple Health.** If you turn on Save to Apple Health, HeartTrack++ writes heart rate, heart rate variability (SDNN), breathing rate, and heartbeat timing to Health. The iPhone app reads back the samples HeartTrack++ itself saved, to tell you whether a log is already in Health. If you turn on Blood oxygen in Session statistics, it also reads blood oxygen and heart rate that other apps saved to Health (such as a pulse-oximeter ring) for the session's time, to show beside it; this stays on your iPhone and is never written back or sent anywhere. It does not read your other health records. On Apple Watch, HeartTrack++ starts an outdoor run workout so recording continues with your wrist down, and saves that workout to Health; the workout reads the watch's own heart rate, energy, and distance while it runs. You can change Health access at any time in the Health app under Sharing > Apps.
 
 **Local network (Apple TV).** If you turn on Show on Apple TV, the iPhone shares your live heart rate, ECG, and breathing with the HeartTrack++ app on an Apple TV on the same Wi-Fi network. This stays on your local network and is not sent over the internet, but it is not encrypted, so other devices on the same network could read it. It is off until you turn it on; turn it off on shared or public networks.
 
